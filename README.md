@@ -28,8 +28,6 @@ If you use the code or datasets, please cite the associated research paper and r
 
 **Paper:** https://doi.org/10.48550/arXiv.2612.10427
 
-**Repository DOI:** https://doi.org/10.5281/zenodo.25225687
-
 ## License
 
 - Source code: MIT License.
