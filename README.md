@@ -22,20 +22,17 @@ All source codes and datasets are available in the root directory of this reposi
 
 The implementations use Python and scientific computing libraries, including NumPy, SciPy, Pandas, and relevant optimisation packages.
 
-See `requirements.txt` for dependencies.
-
 ## Citation
 
 If you use the code or datasets, please cite the associated research paper and repository.
 
-**Paper:** [Insert paper reference]
+**Paper:** https://doi.org/10.48550/arXiv.2612.10427
 
-**Repository DOI:** [Insert Zenodo DOI]
+**Repository DOI:** https://doi.org/10.5281/zenodo.25225687
 
 ## License
 
 - Source code: MIT License.
-- Numerical datasets: CC BY 4.0.
 
 ## Author
 
