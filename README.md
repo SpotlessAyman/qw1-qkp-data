@@ -16,7 +16,7 @@ The study considers two quantum many-body models:
 - Fermi-Hubbard model
 - Heisenberg spin model
 
-All source codes and datasets are available in the root directory of this repository.
+All source codes and datasets are available in the root directory of this repository. To run the codes, you need to put all files in same directory and run it.
 
 ## Requirements
 
